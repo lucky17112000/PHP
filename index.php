@@ -7,9 +7,12 @@
     <title>Document</title>
 </head>
 <body>
-    <?php 
+   <form action="valid.php"  method="post" enctype="multipart/form-data">
+    name: <input type="text" name="name">
+    email: <input type="enail" name="email">
+    FILE: <input type="file" name='file'>
+    <input type="submit" value="submit">
     
-    echo "My name is alamin";
-    ?>
+   </form> 
 </body>
 </html>

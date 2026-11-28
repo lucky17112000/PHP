@@ -25,6 +25,20 @@ $num1 = "30";
 $num2 ="20alamin";
 echo $num1 / $num2;
 
+$person =["name"=> "Alamin" , "age"=>25];
+foreach($person as $key => $value){
+    echo "$key : $value <br>";
+}
+
+
+function add($a , $b){
+    return $a+$b;
+};
+
+echo add(10 , 20);
+
+
+
 
 
 
